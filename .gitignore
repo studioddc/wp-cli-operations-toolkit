@@ -1,0 +1,22 @@
+# Environment and secrets — never commit real credentials to this repository.
+.env
+.env.*
+*.pem
+*.key
+
+# WP-CLI local cache and packages
+wp-cli.local.yml
+vendor/
+
+# Logs and backups produced by the scripts
+*.log
+*-backup-*.sql
+/backups/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
